@@ -1,0 +1,10 @@
+{
+  "name": "Nesr chat",
+  "description": "موقع مفاجأة أنيق محمي بكلمة سر يضم رسالة خاصة ومعرض ذكريات وبطاقات هدايا تفاعلية مع إمكانية التخصيص الكامل ومشاركة الرابط.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
